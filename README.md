@@ -1,4 +1,4 @@
-#•	Restaurant Map & Ordering App
+#	Restaurant Map & Ordering App
 
 A WPF-based desktop application developed for a restaurant to support food ordering and delivery operations. The application integrates API-based authentication and interactive map functionality to assist with managing delivery-related geographic information.
 
